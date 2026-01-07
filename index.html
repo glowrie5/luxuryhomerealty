@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxury Homes Realty</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <style>
+    body {
+      background-color: #000;
+      color: #e0e0e0;
+      padding-top: 80px;
+    }
+    .navbar {
+      background-color: #0d1117 !important;
+    }
+     .navbar {
+      transition: all 0.5s ease;
+    }
+    .navbar .nav-link {
+      color: #ffffff !important;
+    }
+    .navbar .nav-link:hover {
+      color: #00bfff !important;
+    }
+    .hero-section {
+      background: url('images/hero.jpg') center center/cover no-repeat;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    }
+    section {
+      background-color: #0d1117;
+      color: #cbd5e0;
+      padding: 80px 0;
+    }    
+    service-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 20px;
+    }
+    .service-box {
+      padding: 40px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      background: linear-gradient(to right, #0d1117, rgb(8, 18, 27));
+      border-left: 10px solid #00bfff;
+      border-radius: 8px;
+    }
+    .service-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px rgba(3, 166, 236, 0.84);
+    }
+    .btn-primary {
+      background-color: #00bfff;
+      border: none;
+    }
+    .btn-primary:hover {
+      background-color: #008ecc;
+    }
+    footer {
+      background-color: #0d1117;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Luxury Homes Realty</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="property.html">Explore Listings</a></li>
+          <li class="nav-item"><a class="nav-link" href="why-us.html">Why Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero-section text-center" id="hero">
+    <div class="container">
+      <h1 class="display-4 fw-bold text-uppercase">Luxury Living Begins Here</h1>
+       <img src="images/house picture2.jpg" alt="Property Image 1">
+      <p class="lead fst-italic">Discover exceptional properties, curated for your lifestyle.</p>
+      <a href="property.html" class="btn btn-primary btn-lg mt-3">Explore Listings</a>
+    </div>
+  </header>
+
+   <!-- About -->
+  <section id="about">
+    <div class="container text-center">
+      <h2 class="mb-4">About Luxury Homes Realty</h2>
+      <p class="lead text-white">
+        At <strong>Luxury Homes Realty</strong>, we specialize in connecting discerning clients with the most prestigious properties across the region.
+        Whether you’re buying, selling, or investing in a luxury home, we’re here to deliver white-glove service and unmatched market insight.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container text-center">
+      <h2 class="mb-4">Our Services</h2>
+      <div class="row text-center g-4">
+        <div class="col-md-4"> 
+          <div class="service-box">
+          <h5>Luxury Home Sales</h5>
+          <p>We market elite residences to the world’s most qualified buyers, using premium tools and strategies.</p>
+        </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-box">
+          <h5>Buyer Representation</h5>
+          <p>Our experienced agents help you find and acquire your dream home with confidence and ease.</p>
+        </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-box">
+          <h5>Investment Advisory</h5>
+          <p>Get expert guidance for acquiring income-generating luxury properties or flipping premium estates.</p>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why-us">
+    <div class="container text-center">
+      <h2 class="mb-5">Why Choose Luxury Homes Realty?</h2>
+      <div class="row text-center g-4">
+        <div class="col-md-4 mb-4">
+          <div class="service-box">
+          <h6>🔑 Trusted Expertise</h6>
+          <p>Decades of market experience and a reputation for excellence.</p>
+        </div>
+        </div>
+        <div class="col-md-4 mb-4">
+        <div class="service-box">
+          <h6>💼 Personalized Approach</h6>
+          <p>We tailor our strategy to your unique lifestyle, goals, and timeline.</p>
+        </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="service-box">
+          <h6>🌍 Global Network</h6>
+          <p>Access exclusive listings and buyers through our international reach.</p>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="text-white text-center py-5" style="background-color: #00bfff !important;">
+    <div class="container">
+      <h2 class="mb-3 fw-bold text-uppercase">Ready to Live in Luxury?</h2>
+      <p class="lead">Let our experts match you with a home that mirrors your lifestyle.</p>
+      <a href="contact.html" class="btn btn-dark btn-lg mt-3">Contact Our Team</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-white text-center py-3">
+    &copy; 2025 Luxury Homes Realty. All rights reserved.
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script/script.js"></script>
+    <script>
+    gsap.from(".navbar", { duration: 1, y: -100, ease: "bounce.out" });
+    gsap.from(".service-box", { opacity: 0, y: 50, duration: 1, stagger: 0.2 });
+  </script>
+</body>
+</html>
+
